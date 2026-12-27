@@ -1,28 +1,28 @@
 class Trailmix < Formula
   desc "Shared Markdown memory for AI agents"
   homepage "https://github.com/andrewmarous/trailmix"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.2/trailmix_0.3.2_darwin_arm64.tar.gz"
-      sha256 "421664f87d3e8c20df6d3f6c950e63581f66551cd374fc0ca00432ddbc35b0e5"
+      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.3/trailmix_0.3.3_darwin_arm64.tar.gz"
+      sha256 "afaa339236f32f583ea2aceb0d9e9537d698f550b4994a68338adee5d80285ca"
     end
     on_intel do
-      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.2/trailmix_0.3.2_darwin_amd64.tar.gz"
-      sha256 "80ed81e60f70fead028724bd4fa1f8bec9f3678facbcf4d14d0ff6b3c10b4a96"
+      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.3/trailmix_0.3.3_darwin_amd64.tar.gz"
+      sha256 "662e0ef72d54d0d038a0f6f44a850e107db30bd100a5ffc8b3b70162bb8a24e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.2/trailmix_0.3.2_linux_arm64.tar.gz"
-      sha256 "0150fd5717c4351dce2d2b71863783ce699eb42ca9be125feb07d1064ec1f4d7"
+      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.3/trailmix_0.3.3_linux_arm64.tar.gz"
+      sha256 "7cd1f5c5a778ef2d12b5e782ffd18f2d015c70251c303c25652f591d1772ec6b"
     end
     on_intel do
-      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.2/trailmix_0.3.2_linux_amd64.tar.gz"
-      sha256 "3b30c95220aacf0d9c1994963b1daec6cde186c9d5970923142268047a4cb606"
+      url "https://github.com/andrewmarous/trailmix/releases/download/v0.3.3/trailmix_0.3.3_linux_amd64.tar.gz"
+      sha256 "e155bf33abf53cbbc59cd92228b96d9bb0cfa63ee8f4b6617cded3edbd1413aa"
     end
   end
 
